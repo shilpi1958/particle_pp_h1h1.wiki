@@ -32,35 +32,35 @@ our results show x1 x2 > x3 x4
 thus x4 << x1 for this to happen
 probability of  [h2 > a a] is less than [h2 > b b~]
 
-Comparison of Eta_b
+Comparison of Eta_b:
 Both the processes show similar graph. On the edges some fluctuations are seen due to less no of events in those bins. 
 
-Comparison of Eta_b~
+Comparison of Eta_b~:
 Both the processes show similar graph. On the edges some fluctuations are seen due to less no of events in those bins. 
 
-Comparison of Eta_a
+Comparison of Eta_a:
 Both the processes show similar graph. On one edge some fluctuations are seen.
 
-Comparison of phi_b
+Comparison of phi_b:
 Both the processes show similar graph
 
-Comparison of phi_b~
+Comparison of phi_b~:
 Both the processes show similar graph
 
-Comparison of phi_a
+Comparison of phi_a:
 Both the processes show similar graph
 
-Comparison of pT_b
+Comparison of pT_b:
 The particles decayed from h2(more massive particle) have higher pT
 
-Comparison of pT_b~
+Comparison of pT_b~:
 The particles decayed from h2(more massive particle) have higher pT
 
-Comparison of pT_a
+Comparison of pT_a:
 The particles decayed from h2(more massive particle) have higher pT
 
-Comparison of mass h1(reconstructed)
+Comparison of mass h1(reconstructed):
 Both processes show same peak.
 
-Comparison of mass h2(reconstructed)
+Comparison of mass h2(reconstructed):
 Both processes show similar distribution.
